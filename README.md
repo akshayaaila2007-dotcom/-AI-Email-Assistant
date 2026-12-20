@@ -2,6 +2,10 @@
 
 An AI email assistant built with **Streamlit**, **LangGraph** and **Groq**. Describe what you need in plain English and the assistant drafts, summarizes or classifies emails. It only generates text and never sends email.
 
+🚀 Live Demo: Click here to use AI Email Assistant:https://md6edp7gxzwvpfecswpjqq.streamlit.app/
+
+An AI-powered Email Assistant built using Python, Streamlit, LangGraph and Groq API.
+
 ## Features
 
 - **Draft email**: subject, greeting, body and closing in four tones (Professional, Formal, Friendly, Casual), with copy and regenerate.
